@@ -62,3 +62,11 @@ I learned how to build a full-stack application using JavaScript, Node.js and Ex
 
 - GitHub Repository: https://github.com/jeyapradaJ/Skill-Shelf-Live-Query-Filter-System
 - Live Application: https://skill-shelf-live-query-filter-system.onrender.com
+
+## Screenshots
+
+### Main Page
+![Main Page](screenshot.png)
+
+### Course Results, Filters and Pagination
+![Search and Filters](search-filter.png)
