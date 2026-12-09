@@ -48,7 +48,7 @@ Run API checks against the running local server:
 
 For live API checks:
 
-`node check-api.mjs YOUR_RENDER_URL`
+`node check-api.mjs https://skill-shelf-live-query-filter-system.onrender.com`
 
 ## Manual Testing
 
@@ -60,5 +60,5 @@ I learned how to build a full-stack application using JavaScript, Node.js and Ex
 
 ## Project Links
 
-- GitHub Repository: Add your GitHub repository URL here.
-- Live Application: Add your Render URL here.
+- GitHub Repository: https://github.com/jeyapradaJ/Skill-Shelf-Live-Query-Filter-System
+- Live Application: https://skill-shelf-live-query-filter-system.onrender.com
